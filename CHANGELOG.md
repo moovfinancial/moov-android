@@ -1,3 +1,14 @@
+# v0.26.7 (2026-11-30)
+
+## :bug: Fixes
+
+- fixes tap failures in apps that enable code shrinking
+
+## Misc
+
+- minor bugfixes in attestation failure reporting
+- dependency upgrades (bugfix/security)
+
 # v0.26.6 (2026-11-23)
 
 ## Misc
