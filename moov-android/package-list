@@ -146,9 +146,9 @@ $dokka.location:io.moov.sdk.models/UiMessageEvent///PointingToDeclaration/moov-
 $dokka.location:io.moov.sdk.models/VerificationMethod.PIN///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}moov-android/io.moov.sdk.models/-verification-method/-p-i-n/index.html
 $dokka.location:io.moov.sdk.models/VerificationMethod.SIGNATURE///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}moov-android/io.moov.sdk.models/-verification-method/-s-i-g-n-a-t-u-r-e/index.html
 $dokka.location:io.moov.sdk.models/VerificationMethod///PointingToDeclaration/moov-android/io.moov.sdk.models/-verification-method/index.html
-$dokka.location:io.moov.sdk.models/VerificationMethod/entries/#/PointingToDeclaration/moov-android/io.moov.sdk.models/-verification-method/entries.html
-$dokka.location:io.moov.sdk.models/VerificationMethod/valueOf/#kotlin.String/PointingToDeclaration/moov-android/io.moov.sdk.models/-verification-method/value-of.html
-$dokka.location:io.moov.sdk.models/VerificationMethod/values/#/PointingToDeclaration/moov-android/io.moov.sdk.models/-verification-method/values.html
+$dokka.location:io.moov.sdk.models/VerificationMethod/entries/#/companion/PointingToDeclaration/moov-android/io.moov.sdk.models/-verification-method/entries.html
+$dokka.location:io.moov.sdk.models/VerificationMethod/valueOf/#kotlin.String/companion/PointingToDeclaration/moov-android/io.moov.sdk.models/-verification-method/value-of.html
+$dokka.location:io.moov.sdk.models/VerificationMethod/values/#/companion/PointingToDeclaration/moov-android/io.moov.sdk.models/-verification-method/values.html
 $dokka.location:io.moov.sdk////PointingToDeclaration/moov-android/io.moov.sdk/index.html
 $dokka.location:io.moov.sdk//TAG/#/PointingToDeclaration/moov-android/io.moov.sdk/-t-a-g.html
 $dokka.location:io.moov.sdk//getStringStackTrace/kotlin.Throwable#/PointingToDeclaration/moov-android/io.moov.sdk/get-string-stack-trace.html
