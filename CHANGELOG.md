@@ -1,3 +1,21 @@
+# v0.26.9 (2026-12-03)
+
+## Misc
+
+- dependency upgrades (bugfix/security)
+
+# v0.26.8 (2026-12-03)
+
+## Misc
+
+- dependency upgrades (bugfix/security)
+
+# v0.26.7 (2026-11-30)
+
+## Misc
+
+- dependency upgrades (bugfix/security)
+
 # v0.26.6 (2026-11-23)
 
 ## Misc
